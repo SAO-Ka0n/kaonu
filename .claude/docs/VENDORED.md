@@ -9,6 +9,7 @@ Installed as project skills, commands have no plugin prefix (`/poteto-mode`, not
 | [pstack](https://github.com/cursor/plugins/tree/main/pstack) (Lauren Tan) | `cursor/plugins@4dd1d05`, v0.15.36 | `harness/pstack/claude-code/{skills,agents,docs}` → `.claude/{skills,agents,docs}` | MIT, `PSTACK-LICENSE` |
 | [Matt Pocock skills](https://github.com/mattpocock/skills) | `mattpocock/skills@a496f55` | `grill-me`, `grilling`, `grill-with-docs`, `to-spec`, `to-tickets`, `triage`, `setup-matt-pocock-skills` | MIT, `MATT-POCOCK-SKILLS-LICENSE` |
 | [Compound Engineering](https://github.com/EveryInc/compound-engineering-plugin) (Every) | `EveryInc/compound-engineering-plugin@f1b2499` | `ce-compound`, `ce-compound-refresh` | MIT, `COMPOUND-ENGINEERING-LICENSE` |
+| [cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) (Cursor) | `cursor/plugins@4d5593e` | `cursor-team-kit/skills/deslop` → `.claude/skills/deslop`, unchanged. poteto-mode runs it before every commit. Its frontmatter has no `disable-model-invocation`, so the Skill tool can call it. | MIT, `CURSOR-TEAM-KIT-LICENSE` |
 
 `social-search` is our own skill.
 
